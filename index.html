@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Todo List</title>
+  <link rel="stylesheet" href="./CSS/style.css">
+</head>
+
+<body>
+  <div class="todo">
+
+    <h2>todo list</h2>
+
+    <div class="todo-container">
+      <div class="input">
+        <input type="text" id="todoInput" class="todoinput" placeholder="What's need to be done?">
+        <button class="addBtn">ADD</button>
+      </div>
+
+      <div class="list-container">
+        <ul id="todoList">
+        </ul>
+      </div>
+    </div>
+
+    <hr class="bottom-line">
+
+    <div class="count">
+      <p>total item <span id="listCount">0</span></p>
+      <button class="deleteBtn">Delete All</button>
+    </div>
+
+  </div>
+
+
+  <script src="./JS/script.js"></script>
+</body>
+
+</html>

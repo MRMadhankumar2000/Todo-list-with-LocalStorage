@@ -1,0 +1,163 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif ;
+}
+
+:root{
+    --bg:linear-gradient(-45deg,#3b82f6, #8b5cf6, #ec4899);
+    --font:#78BEED;
+}
+
+body{
+    height: 100vh;
+    background:var(--bg);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.todo{
+    height: 30em;
+    width: 27em;
+    padding: 1em 1.5em;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    border-radius: 1em;
+    box-shadow: 0 0em 1em 1em  rgb(237, 242, 244, .2);
+    background-color: rgb(237, 242, 244, .7);
+    backdrop-filter: blur(5px);
+}
+
+.todo h2{
+    text-transform: uppercase;
+    text-align: center;
+}
+
+.todo-container{
+    /* border: 2px solid red; */
+    height: 20em;
+}
+
+.todo-container .input{
+    display: flex;
+    justify-content: space-evenly;
+    position: relative;
+    height: 3em;
+}
+
+.input input{
+    width: 100%;
+    padding: 0 0 0 .5em;
+    font-size: 1rem;
+    border-radius: .5em;
+    border: none;
+}
+
+.input button{
+    background: #3b82f6;
+    font-size: 1rem;
+    border: none;
+    padding: .5em 1em;
+    border-radius: .5em;
+    font-weight: 600;
+    position: absolute;
+    right: .5em;
+    top: .3em;
+    color: white;
+    cursor: pointer;
+}
+
+.list-container{
+    height: 80%;
+    margin-top: 1em;
+    overflow-y: scroll;
+    padding: .5em;
+}
+
+.list-container ul{
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+}
+
+ul li{
+    font-size:1.2rem ;
+    margin: .5em 0;
+    padding: 0 .5em;
+    display: flex;
+    align-items: center;
+    color: #3b82f6;
+    position: relative;
+}
+
+
+.bottom-line{
+    border: 1px solid rgb(237, 242, 244);
+}
+
+.count{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.count button{
+    padding: .5em 1em;
+    border-radius: .5em;
+    font-weight: 700;
+    border: none;
+    color: white;
+    background-color: #8b5cf6;
+    cursor: pointer;
+}
+
+.list-container::-webkit-scrollbar{
+    scrollbar-width: thin;
+}
+
+.list-container::-webkit-scrollbar-track{
+    background: rgb(237, 242, 244, .5);
+}
+
+.list-container::-webkit-scrollbar-thumb{
+    background: #78BEED;
+    border-radius: 1em;
+}
+
+.disabled{
+    text-decoration: line-through #ec4899;
+}
+
+input[type='checkbox']{
+    width: 22px;
+    height: 22px;
+    margin-right: 1em;
+    cursor: pointer;
+}
+
+.delete-todoList{
+    padding: .4em .9em;
+    position: absolute;
+    right: .5em;
+    font-weight: 600;
+    border: none;
+    background: #3b82f6;
+    color: white;
+    border-radius: .3rem;
+    cursor: pointer;
+}
+
+.edit-todoList{
+    padding: .4em .9em;
+    position: absolute;
+    left: 17em;
+    font-weight: 600;
+    border: none;
+    background: #3b82f6;
+    color: white;
+    border-radius: .3rem;
+    cursor: pointer;
+}
